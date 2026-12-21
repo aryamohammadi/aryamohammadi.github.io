@@ -1,33 +1,42 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.350
-I built Brickt’s server-side checks
-to control who can see each bid.
+00:00:00.000 --> 00:00:03.600
+Jo · Summit Drywall
+Thursday’s 9 AM visit is blocked by electrical rough-in.
 
-00:00:04.400 --> 00:00:08.580
-The general contractor compares two simulated
-bids for electrical work at Birch House.
+00:00:03.750 --> 00:00:07.600
+Eli · Apex Electric
+“Rough-in complete.”
 
-00:00:08.670 --> 00:00:11.300
-Apex Electric sees only its own $48,600 bid.
+00:00:07.670 --> 00:00:10.500
+Eli marks the electrical rough-in done.
+Drywall is ready before Maya confirms.
 
-00:00:11.320 --> 00:00:13.450
-Apex tries to open bid B-105.
+00:00:10.700 --> 00:00:12.840
+Maya · Project manager
+Confirm or send back
 
-00:00:13.470 --> 00:00:15.870
-The server checks the role and company.
-Volt Works owns the bid.
+00:00:12.900 --> 00:00:14.750
+Electrical rough-in confirmed.
 
-00:00:15.890 --> 00:00:18.420
-The server denies access
-and returns no amount.
+00:00:14.880 --> 00:00:17.750
+Eli · Apex Electric
+Electrical invoice for $4,800
 
-00:00:18.720 --> 00:00:23.570
-Volt Works sees only its own $52,300 bid.
+00:00:17.870 --> 00:00:19.570
+Invoice issued.
 
-00:00:23.840 --> 00:00:26.600
-I’m Arya Mohammadi, co-founder of Brickt.
+00:00:19.720 --> 00:00:23.950
+Jules · General contractor
+Records $4,800 sent to Apex Electric.
 
-00:00:26.650 --> 00:00:30.000
-Our team of three went from design
-to staging in seven weeks.
+00:00:24.130 --> 00:00:28.710
+Eli confirms receipt of $4,800.
+
+00:00:29.000 --> 00:00:32.100
+Sam · Client
+Three of five tasks complete. Drywall is next.
+
+00:00:32.150 --> 00:00:36.000
+Agreed price $32,000
+Paid $12,000 · Owed $20,000
