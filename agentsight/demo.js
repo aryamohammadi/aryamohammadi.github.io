@@ -22,11 +22,11 @@ contribution:'<circle cx="12" cy="12" r="4.6"/><path d="M2 12h5m10 0h5"/>',close
 const icon=name=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">'+glyph[name]+'</svg>';
 $$('[data-icon]').forEach(i=>i.innerHTML=icon(i.dataset.icon));
 const scenes=[
-  {title:'Two transcripts, one session',desc:'Cursor gives each subagent its own file. I wrote the discovery logic to count only the parent transcript, so the session appears once.',tag:'',target:0,ms:6100},
-  {title:'What if only the subagent writes?',desc:'The subagent writes again 120 seconds later. I check both timestamps so AgentSight refreshes the session even when the parent file hasn’t changed.',tag:'Cache refreshed',target:1,ms:6300},
-  {title:'One session ID, two workspaces',desc:'Cursor saved the same session in repo and empty-window. I keep the project copy even when the empty-window file is newer.',tag:'2 copies · 1 kept',target:0,ms:6400},
-  {title:'A read-only SQLite lookup',desc:'I use the transcript ID to find the matching record in Cursor’s database. That gives me the model, workspace and session duration.',tag:'Read-only lookup',target:2,ms:6400},
-  {title:'What if the database is missing?',desc:'I made the SQLite lookup optional. If the database is missing or locked, you still see the prompt and the subagent’s work.',tag:'Transcript only',target:2,ms:6200}
+  {title:'Parent session discovery',desc:'Cursor saves a separate file for each subagent. I count only the parent transcript so each session appears once.',tag:'',target:0,ms:6100},
+  {title:'Subagent updates',desc:'The subagent writes again 120 seconds later. I check both timestamps so AgentSight refreshes the session even when the parent file hasn’t changed.',tag:'Cache refreshed',target:1,ms:6300},
+  {title:'Duplicate sessions across workspaces',desc:'Cursor saved the same session in repo and empty-window. I keep the project copy even when the empty-window file is newer.',tag:'2 copies · 1 kept',target:0,ms:6400},
+  {title:'Read-only SQLite lookup',desc:'I use the transcript ID to find the matching record in Cursor’s database. That gives me the model, workspace and session duration.',tag:'Read-only lookup',target:2,ms:6400},
+  {title:'Transcript-only mode',desc:'I made the SQLite lookup optional. If the database is missing or locked, you still see the prompt and the subagent’s work.',tag:'Transcript only',target:2,ms:6200}
 ];
 const controls=$$('.steps button'), nodes=$$('.node'), wires=$('#wires'), stage=$('.stage'), hero=$('#theater');
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -138,9 +138,9 @@ function show(index,{guided=false,finish=false,initial=false,intro=false}={}){
  $('#fileChild').textContent=index===1?'Modified +'+s.updated+'s':shorten(childID)+'.jsonl';
  $('#tag').textContent=intro?'Before PR #149':finish?'Session restored':data.tag;
  $('#tag').classList.toggle('warn',index===4);
- $('#summary').textContent=intro?'Why Cursor sessions were missing':finish?'What we shipped in PR #149':data.title;
+ $('#summary').textContent=intro?'Cursor session tracing':finish?'Merged in PR #149':data.title;
  $('#desc').textContent=intro
-   ?'We couldn’t trace Cursor’s API calls, so we used the files Cursor already saves.'
+   ?'We used Cursor’s local transcripts and SQLite database to trace sessions without eBPF.'
    :finish
      ?'Alec Asdourian and I added Cursor support to AgentSight. I built session discovery and the read-only SQLite lookup in Rust.'
      :data.desc;
