@@ -3,33 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arya Mohammadi | Computer Science & Mathematics @ UCSD</title>
-    <meta name="description" content="Arya Mohammadi - Computer Science & Mathematics student at UC San Diego. Previously a Software Developer Intern at IBM, building full-stack and AI-integrated systems.">
+    <title>Arya Mohammadi | Software Engineer</title>
+    <meta name="description" content="Arya Mohammadi - Mathematics &amp; Computer Science student at UC San Diego. Previously a Software Developer Intern at IBM, building full-stack and AI-integrated systems.">
     <meta name="keywords" content="Arya Mohammadi, UCSD, Computer Science, Mathematics, IBM, watsonx, Brickt, Arya Electric, Full-Stack Developer, RAG, React, Next.js, TypeScript, Node.js, Python, Rust, C++, Software Engineer">
     <meta name="author" content="Arya Mohammadi">
-    <meta name="theme-color" content="#EAE1D6">
-    
+    <meta name="theme-color" content="#ffffff">
+
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Arya Mohammadi | Computer Science & Mathematics Student">
-    <meta property="og:description" content="Computer Science & Mathematics student at UC San Diego. Previously a Software Developer Intern at IBM, building full-stack and AI-integrated systems.">
+    <meta property="og:title" content="Arya Mohammadi | Software Engineer">
+    <meta property="og:description" content="Mathematics &amp; Computer Science student at UC San Diego. Previously a Software Developer Intern at IBM, building full-stack and AI-integrated systems.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://aryamohammadi.github.io">
-    <meta property="og:image" content="https://aryamohammadi.github.io/images/arya-og.jpg">
-    
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Arya Mohammadi | Computer Science & Mathematics Student">
-    <meta name="twitter:description" content="Computer Science & Mathematics student at UC San Diego. Previously a Software Developer Intern at IBM, building full-stack and AI-integrated systems.">
-    <meta name="twitter:image" content="https://aryamohammadi.github.io/images/arya-og.jpg">
-    
-    <!-- Little icon for the browser tab -->
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    
-    <!-- Preload only the above-the-fold hero photo; everything else lazy-loads -->
-    <link rel="preload" as="image" href="images/arya-hero.webp" type="image/webp" fetchpriority="high">
+    <meta property="og:image" content="https://aryamohammadi.github.io/images/arya-illustration.webp">
 
+    <meta property="og:image:alt" content="Illustrated portrait of Arya Mohammadi">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Arya Mohammadi | Software Engineer">
+    <meta name="twitter:description" content="Mathematics &amp; Computer Science student at UC San Diego. Previously a Software Developer Intern at IBM, building full-stack and AI-integrated systems.">
+    <meta name="twitter:image" content="https://aryamohammadi.github.io/images/arya-illustration.webp">
+
+    <link rel="icon" type="image/webp" href="images/arya-illustration.webp">
+    <link rel="apple-touch-icon" href="images/arya-illustration.webp">
+    <link rel="preload" as="image" href="images/arya-portrait.webp" type="image/webp" fetchpriority="high">
     <link rel="canonical" href="https://aryamohammadi.github.io/">
 
     <!-- Structured data for search engines -->
@@ -39,8 +36,8 @@
         "@type": "Person",
         "name": "Arya Mohammadi",
         "url": "https://aryamohammadi.github.io/",
-        "image": "https://aryamohammadi.github.io/images/arya-og.jpg",
-        "alumniOf": {
+        "image": "https://aryamohammadi.github.io/images/arya-illustration.webp",
+        "affiliation": {
             "@type": "CollegeOrUniversity",
             "name": "University of California, San Diego"
         },
@@ -52,333 +49,134 @@
     }
     </script>
 
-    <!-- Tailwind CSS, built with the Tailwind CLI (see tailwind.config.js) -->
-    <link rel="stylesheet" href="css/tailwind.css">
-    
-    <!-- Font Awesome for all the cool icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    
-    <!-- My custom styles on top of Tailwind -->
-    <link rel="stylesheet" href="css/styles.css">
-    <!-- Typography: Space Grotesk for headings, Inter for body -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+    <link rel="preload" href="agentsight/bold.woff" as="font" type="font/woff" crossorigin>
+    <link rel="stylesheet" href="css/styles.css?v=portfolio-2">
+    <script src="js/main.js?v=portfolio-2" defer></script>
 </head>
-<body class="bg-[#EAE1D6] text-[#2E211B] overflow-x-hidden">
-
-
-    <!-- Navigation bar goes here -->
-    <header class="fixed w-full z-50 bg-[#EAE1D6]/90 backdrop-blur border-b-2 border-[#D6C8B8]">
-    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-        <a href="#" class="font-bold text-lg tracking-tight">Arya M</a>
-        
-        <!-- Navigation menu for bigger screens -->
-        <div class="hidden md:flex items-center space-x-2">
-            <a href="#about" class="text-[#65564C] hover:text-[#2E211B] text-sm font-medium px-3 py-2">About</a>
-            <a href="#projects" class="text-[#65564C] hover:text-[#2E211B] text-sm font-medium px-3 py-2">Projects</a>
-            <a href="#skills" class="text-[#65564C] hover:text-[#2E211B] text-sm font-medium px-3 py-2">Skills</a>
-            <a href="#contact" class="text-[#65564C] hover:text-[#2E211B] text-sm font-medium px-3 py-2">Contact</a>
-        </div>
-        
-        <!-- Mobile Navigation Button -->
-        <div class="md:hidden">
-            <button onclick="toggleMobileMenu()" class="text-[#2E211B] p-2" aria-label="Menu">
-                <svg class="h-6 w-6 fill-current" viewBox="0 0 24 24">
-                    <path d="M4 5h16a1 1 0 0 1 0 2H4a1 1 0 1 1 0-2zm0 6h16a1 1 0 0 1 0 2H4a1 1 0 0 1 0-2zm0 6h16a1 1 0 0 1 0 2H4a1 1 0 0 1 0-2z"/>
-                </svg>
-            </button>
-        </div>
+<body id="home">
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="wrap">
+    <nav aria-label="Main">
+      <a href="#home" class="brand" aria-label="Arya Mohammadi, home"><svg class="sun" aria-hidden="true" viewBox="0 0 40 40" stroke="currentColor" stroke-width="5.6"><path transform="rotate(0 20 20)" d="M20 0v40"/><path transform="rotate(30 20 20)" d="M20 0v40"/><path transform="rotate(60 20 20)" d="M20 0v40"/><path transform="rotate(90 20 20)" d="M20 0v40"/><path transform="rotate(120 20 20)" d="M20 0v40"/><path transform="rotate(150 20 20)" d="M20 0v40"/></svg><span>Software Engineer</span></a>
+      <a href="#projects">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
     </nav>
-    
-    <!-- Mobile menu -->
-    <div id="mobile-menu" class="hidden md:hidden bg-[#EAE1D6] border-b-2 border-[#D6C8B8] px-6 py-4">
-        <a href="#about" class="block py-2.5 text-[#2E211B] text-sm font-medium">About</a>
-        <a href="#projects" class="block py-2.5 text-[#2E211B] text-sm font-medium">Projects</a>
-        <a href="#skills" class="block py-2.5 text-[#2E211B] text-sm font-medium">Skills</a>
-        <a href="#contact" class="block py-2.5 text-[#2E211B] text-sm font-medium">Contact</a>
-    </div>
-</header>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="intro">
+      <h1 id="intro">Arya <span>Mohammadi</span></h1>
+      <p>I build developer tools and software for construction teams.<br> Math &amp; CS at UC San Diego. <a href="#experience">Previously&nbsp;at&nbsp;IBM</a>.</p>
+      <div class="portrait">
+        <img src="images/arya-portrait.webp" width="1163" height="2048" alt="Arya Mohammadi seated at a table reflected in a mirror" fetchpriority="high">
+      </div>
+    </section>
 
-    
-    <!-- Main landing section with my photo and typing animation -->
-    <section id="home" class="flex items-center pt-28 pb-14">
-    <div class="container mx-auto px-6">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+    <section id="projects" aria-label="Projects">
+      <article id="agentsight" aria-labelledby="agentsight-title">
+        <div class="feature-head">
+          <span class="category">Open source</span>
+          <h2 id="agentsight-title">AgentSight</h2>
+          <div class="actions">
+            <a href="agentsight/#watch" class="watch"><svg class="play" aria-hidden="true" viewBox="0 0 14 16"><path fill="currentColor" d="M2 1 14 8 2 15Z"/></svg> Watch 33s</a>
+            <a href="agentsight/" class="link">Try the demo <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+          </div>
+        </div>
+        <div class="feature">
+          <h3>Two transcripts.<br>One session.</h3>
+          <div class="story">
+            <p>I co-built Cursor support for AgentSight, an open-source tool for tracing AI agents. Cursor writes a separate transcript for each subagent. My Rust code counts the parent session once, even when only a subagent is active.</p>
+            <p>I also added a read-only SQLite lookup for the model, duration and workspace.</p>
+            <div class="links"><a class="link" href="https://github.com/eunomia-bpf/agentsight/pull/149">Merged PR #149 <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a><a class="link" href="https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.4">Release v1.0.4 <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a></div>
+          </div>
+        </div>
+      </article>
+      <section class="projects-list" aria-labelledby="more-title">
+        <h2 class="section-title" id="more-title">More projects</h2>
+        <article class="project">
+          <div class="project-title"><h3>Arya Electric</h3><p class="caption">2025</p></div>
+          <div class="description"><p>I built the site our electrical contracting business uses to take quote requests. Customers describe a job in English, Spanish or Persian, and we get the details by text and email.</p><p class="caption">Next.js · Claude Haiku · Twilio</p></div>
+          <div class="links"><a class="link" href="https://aryaelectric.com/" aria-label="Arya Electric live site">Live site <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a><a class="link" href="https://github.com/aryamohammadi/AryaElectricProject-Demo">How it works <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a></div>
+        </article>
+        <article class="project">
+          <div class="project-title"><h3>Brickt</h3><p class="caption">2026</p></div>
+          <div class="description"><p>Two subcontractors can bid on the same job without seeing each other’s prices. I built the server-side permissions. Our team of three took the app from idea to staging in seven weeks.</p><p class="caption">TypeScript · React · PostgreSQL</p></div>
+          <div class="links"><span class="caption">Private project</span></div>
+        </article>
+        <article class="project">
+          <div class="project-title"><h3>DormDuos</h3><p class="caption">2024</p></div>
+          <div class="description"><p>I started a housing community for 500+ UC Riverside students, then built a marketplace where they could find rooms and roommates.</p><p class="caption">React · Express · MongoDB</p></div>
+          <div class="links"><a class="link" href="https://ucr-housing-frontend.vercel.app/" aria-label="DormDuos live site">Live site <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a><a class="link" href="https://github.com/aryamohammadi/Dormduos" aria-label="DormDuos on GitHub">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a></div>
+        </article>
+        <article class="project">
+          <div class="project-title"><h3>Battlestar RPG</h3><p class="caption">2024</p></div>
+          <div class="description"><p>I worked on a five-person team building a terminal RPG. A max heap decides who moves next, so the game can update turn order without sorting every character again.</p><p class="caption">C++ · GoogleTest · CMake</p></div>
+          <div class="links"><a class="link" href="https://github.com/aryamohammadi/Battlestar-RPG" aria-label="Battlestar RPG on GitHub">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a></div>
+        </article>
+      </section>
+    </section>
 
-            <div class="lg:col-span-7 order-2 lg:order-1">
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl mb-5">
-                    Hi, I'm Arya. I study <span class="accent">Math&nbsp;+&nbsp;CS</span> at UCSD.
-                </h1>
-                <p class="text-lg sm:text-xl text-[#65564C] font-light max-w-xl mb-7">
-                    Currently creating<span class="dots">...</span>
-                </p>
-                <div class="flex flex-wrap gap-4">
-                    <a href="#projects" class="btn-fill">See my work</a>
-                    <a href="#contact" class="btn-line">Get in touch</a>
-                </div>
+    <section id="experience" class="split">
+      <h2 class="section-title">Experience</h2>
+      <div class="rows">
+        <details open>
+          <summary><span><strong>IBM</strong><span class="role">Software Developer Intern</span></span><span class="date">Jun – Sep 2026</span></summary>
+          <div class="detail-copy"><p>On the watsonx Orchestrate team, I normalized search scores and rolled out vector search behind feature flags. Recall@3 rose 55%.</p><p>I automated ranking checks on 1,000+ labeled queries and wrote a Python test framework for over 80 REST endpoints.</p><p>An onboarding agent I built with IBM Granite helped cut support requests by 45%. My team also placed third out of 184 teams in IBM’s internal hackathon with a semantic cache for a coding assistant.</p></div>
+        </details>
+        <details>
+          <summary><span><strong>Arya Electric</strong><span class="role">Software Engineer &amp; Co-Founder</span></span><span class="date">Jun 2025 – Present</span></summary>
+          <div class="detail-copy"><p>The site brought in 25% more inbound leads and over $30,000 in booked jobs. I built a quote intake tool that extracts job details from customer messages, cutting processing time by 40%.</p><p>I also built the dashboard we use to publish project photos. It cut publishing time by 80% and let us update the gallery without redeploying the site.</p></div>
+        </details>
+        <details>
+          <summary><span><strong>UC Riverside</strong><span class="role">Computer Science &amp; Mathematics Tutor</span></span><span class="date">Sep 2024 – Jun 2025</span></summary>
+          <div class="detail-copy"><p>I spent over 600 hours tutoring 400+ students in algorithms, data structures and C++ programming. I wrote more than 50 practice problems that three other tutors adopted.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section id="about" class="split">
+      <h2 class="section-title">About me</h2>
+      <div>
+        <div class="bio">
+          <img src="images/arya-illustration.webp" alt="An illustration of Arya in a beanie and headphones" width="1024" height="1024" loading="lazy">
+          <div>
+            <p>I’m finishing my B.S. in Mathematics and Computer Science at UC San Diego, with graduation expected in June 2027.</p>
+            <p>I’ve worked on search at IBM, co-founded Arya Electric and Brickt, and taught C++ and algorithms as a tutor at UC Riverside.</p>
+            <p>Off the clock, I play guitar.</p>
+          </div>
+        </div>
+        <div class="guitar" id="gwrap" hidden>
+          <div class="instrument">
+            <button data-strum><svg class="play" aria-hidden="true" viewBox="0 0 14 16"><path fill="currentColor" d="M2 1 14 8 2 15Z"/></svg> Strum guitar</button>
+            <div class="notes" role="group" aria-label="Play a guitar string">
+              <button data-note="0" aria-label="Play low E">E</button>
+              <button data-note="1" aria-label="Play A">A</button>
+              <button data-note="2" aria-label="Play D">D</button>
+              <button data-note="3" aria-label="Play G">G</button>
+              <button data-note="4" aria-label="Play B">B</button>
+              <button data-note="5" aria-label="Play high E">E</button>
             </div>
-
-            <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center lg:justify-end">
-                <div class="card tilt-r w-52 h-52 sm:w-60 sm:h-60 lg:w-64 lg:h-64 overflow-hidden">
-                    <picture>
-                        <source srcset="images/arya-hero.webp" type="image/webp">
-                        <img src="images/arya-hero.jpg" alt="Arya Mohammadi" width="288" height="288"
-                             class="w-full h-full object-cover"
-                             loading="eager" decoding="async" fetchpriority="high">
-                    </picture>
-                </div>
-            </div>
-
+          </div>
         </div>
+        <details id="skills">
+          <summary><strong>Tools &amp; skills</strong></summary>
+          <dl><dt>Languages</dt><dd>Python, C++, C, Rust, Java, JavaScript, TypeScript, SQL, HTML and CSS</dd>
+            <dt>Frameworks</dt><dd>Next.js, React, Node.js, Express, FastAPI, Tailwind CSS and Leaflet</dd>
+            <dt>Data and tools</dt><dd>PostgreSQL, SQLite, MongoDB, OpenSearch, Firebase, Twilio, Docker, Vercel, Linux, Git, CMake, gdb and Valgrind</dd>
+            <dt>Testing</dt><dd>pytest, Jest, Supertest, GoogleTest, CI/CD and end-to-end tests</dd>
+            <dt>Systems</dt><dd>REST APIs, authentication, hybrid retrieval, retrieval-augmented generation and Model Context Protocol</dd></dl>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="wrap">
+    <h2>Let’s talk<svg class="sun" aria-hidden="true" viewBox="0 0 40 40" stroke="currentColor" stroke-width="5.6"><path transform="rotate(0 20 20)" d="M20 0v40"/><path transform="rotate(30 20 20)" d="M20 0v40"/><path transform="rotate(60 20 20)" d="M20 0v40"/><path transform="rotate(90 20 20)" d="M20 0v40"/><path transform="rotate(120 20 20)" d="M20 0v40"/><path transform="rotate(150 20 20)" d="M20 0v40"/></svg></h2>
+    <div class="outbound">
+      <a class="link" href="mailto:aryamohammadi.dev@gmail.com">aryamohammadi.dev@gmail.com <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+      <a class="link" href="https://github.com/aryamohammadi">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+      <a class="link" href="https://linkedin.com/in/aryamshahi">LinkedIn <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
     </div>
-</section>
-
-    
-    <!-- About me section -->
-    <section id="projects" class="py-14 sm:py-20">
-    <div class="container mx-auto px-6">
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl mb-10">Selected <span class="accent">work</span></h2>
-        <div class="cards grid grid-cols-1 sm:grid-cols-2 gap-5">
-
-            <!-- Brickt's repo is private, so this card has no link -->
-            <div class="card lift no-link block p-7">
-                <p class="yr">2026 &middot; CO-FOUNDER</p>
-                <h3 class="text-xl mb-2">Brickt</h3>
-                <p class="text-sm text-[#65564C] mb-3">Construction management web app I co-founded and built from concept to staging in 7 weeks on a 3-person team — including role-based access control that enforces permissions server-side and keeps each subcontractor's bids private.</p>
-                <p class="stack">TypeScript &middot; Next.js &middot; React &middot; PostgreSQL</p>
-            </div>
-
-            <a href="https://www.aryaelectric.com" target="_blank" rel="noopener noreferrer" class="card lift block p-7 group">
-                <p class="yr">2025</p>
-                <h3 class="text-xl mb-2">AryaElectric.com <span class="arrow" aria-hidden="true">&rarr;</span></h3>
-                <p class="text-sm text-[#65564C] mb-3">Full-stack platform for a licensed electrical contractor — $30K+ in booked jobs, 25% more inbound leads, AI quote intake with Claude Haiku, and an admin dashboard that cut publishing time by 80%.</p>
-                <p class="stack">Next.js &middot; TypeScript &middot; PostgreSQL &middot; Twilio</p>
-            </a>
-
-            <article id="agentsight" class="card lift no-link p-7" aria-labelledby="agentsight-title">
-                <div>
-                    <p class="yr">2026 &middot; OPEN SOURCE</p>
-                    <h3 class="text-xl mb-2" id="agentsight-title">AgentSight</h3>
-                    <p class="text-sm text-[#65564C] mb-3">I co-built Cursor support for AgentSight, an open-source tool for tracing AI agents. I wrote the Rust code that discovers sessions without double-counting subagents and reads the model, duration, and workspace from Cursor’s SQLite database in read-only mode.</p>
-                    <p class="stack">Rust &middot; SQLite &middot; Python &middot; Released in <a href="https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.4" target="_blank" rel="noopener noreferrer" class="agentsight-release">v1.0.4</a></p>
-                    <div class="agentsight-links">
-                        <a class="btn-fill" href="agentsight/">Explore demo</a>
-                        <a class="agentsight-pr" href="https://github.com/eunomia-bpf/agentsight/pull/149" target="_blank" rel="noopener noreferrer">View PR #149</a>
-                    </div>
-                </div>
-                <figure>
-                    <video controls playsinline muted preload="none" poster="agentsight/preview.jpg"
-                           width="1600" height="900" aria-label="Bringing Cursor into AgentSight, a 33-second walkthrough">
-                        <source src="agentsight/demo.mp4" type="video/mp4">
-                        <track kind="captions" label="English" srclang="en" src="agentsight/captions.vtt">
-                        <a href="agentsight/demo.mp4">Watch the AgentSight walkthrough</a>
-                    </video>
-                    <figcaption>33-second walkthrough &middot; Sample session</figcaption>
-                </figure>
-            </article>
-
-            <a href="https://ucr-housing-frontend.vercel.app/" target="_blank" rel="noopener noreferrer" class="card lift block p-7 group">
-                <p class="yr">2024</p>
-                <h3 class="text-xl mb-2">DormDuos <span class="arrow" aria-hidden="true">&rarr;</span></h3>
-                <p class="text-sm text-[#65564C] mb-3">Founded a 500+ member UCR housing community and built its marketplace — JWT auth, bcrypt hashing, NoSQL-injection sanitization; 28k req/sec on 10k+ listings with 100% branch coverage.</p>
-                <p class="stack">React &middot; Express &middot; MongoDB &middot; JWT</p>
-            </a>
-
-            <a href="https://github.com/aryamohammadi/Battlestar-RPG" target="_blank" rel="noopener noreferrer" class="card lift block p-7 group">
-                <p class="yr">2024</p>
-                <h3 class="text-xl mb-2">Battlestar RPG <span class="arrow" aria-hidden="true">&rarr;</span></h3>
-                <p class="text-sm text-[#65564C] mb-3">Terminal RPG engine built with a 5-person team: MaxHeap combat scheduler with O(log n) turn updates, inventory and save/load persistence, 2.3k lines of GoogleTest coverage.</p>
-                <p class="stack">C++ &middot; STL &middot; GoogleTest &middot; CMake</p>
-            </a>
-
-
-        </div>
-    </div>
-</section>
-
-    
-    <!-- My projects section (the important stuff) -->
-    <section id="about" class="py-14 sm:py-20 border-t-2 border-[#D6C8B8]">
-    <div class="container mx-auto px-6">
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12">
-
-            <div class="lg:col-span-1">
-                <div class="card tilt-l w-40 sm:w-48 mb-6 overflow-hidden">
-                    <picture>
-                        <source srcset="images/arya-formal.webp" type="image/webp">
-                        <img src="images/arya-formal.jpg" alt="Arya Mohammadi" width="480" height="640"
-                             class="w-full h-auto block" loading="lazy" decoding="async">
-                    </picture>
-                </div>
-                <h2 class="text-2xl sm:text-3xl mb-4">Hi, my name is Arya Mohammadi.</h2>
-                <p class="text-sm text-[#65564C] mb-6">Mathematics &amp; Computer Science at UC San Diego. Previously a software developer intern on IBM's watsonx Orchestrate team, and co-founder of Arya Electric and Brickt.</p>
-                <p class="text-sm font-medium">University of California, San Diego</p>
-                <p class="text-sm text-[#65564C]">B.S. Mathematics &amp; Computer Science</p>
-                <p class="text-xs text-[#6F6055] mt-1">Expected June 2027 &middot; GPA 3.7/4</p>
-
-                <div class="mt-8" id="gwrap">
-                    <p class="yr">OFF THE CLOCK</p>
-                    <p class="text-xs text-[#6F6055] mb-3">Run your cursor across the strings.</p>
-                    <svg class="art" viewBox="0 0 600 320" aria-hidden="true">
-  <defs>
-    <radialGradient id="burst" gradientUnits="userSpaceOnUse" cx="150" cy="400" r="170">
-      <stop offset="0%" stop-color="#EBCBA6"/><stop offset="55%" stop-color="#DFB88C"/>
-      <stop offset="85%" stop-color="#C98F5A"/><stop offset="100%" stop-color="#B07038"/>
-    </radialGradient>
-  </defs>
-  <ellipse cx="240" cy="300" rx="215" ry="13" fill="#2E211B" opacity="0.12"/>
-  <g transform="translate(28,308) rotate(-90) scale(0.72)">
-    <path d="M150 300 C 186 300, 218 310, 224 340 C 229 366, 224 392, 221 412
-             C 218 434, 231 446, 240 462 C 250 480, 252 500, 250 516
-             C 246 552, 205 574, 150 574 C 95 574, 54 552, 50 516
-             C 48 500, 50 480, 60 462 C 69 446, 82 434, 79 412
-             C 76 392, 71 366, 76 340 C 82 310, 114 300, 150 300 Z"
-          fill="url(#burst)" stroke="#1C1B19" stroke-width="4"/>
-    <path d="M176 398 C 200 404, 214 424, 212 446 C 210 462, 196 468, 186 460
-             C 176 452, 172 428, 170 412 Z" fill="#2A2622" opacity="0.92"/>
-    <circle cx="150" cy="372" r="24" fill="#14100D"/>
-    <circle cx="150" cy="372" r="28" fill="none" stroke="#84562F" stroke-width="2.5"/>
-    <circle cx="150" cy="372" r="32" fill="none" stroke="#1C1B19" stroke-width="1.5"/>
-    <rect x="110" y="458" width="80" height="24" rx="5" fill="#2A2622" stroke="#1C1B19" stroke-width="2"/>
-    <path d="M118 465 h64" stroke="#F6EFE7" stroke-width="2"/>
-    <g fill="#F6EFE7">
-      <circle cx="122" cy="475" r="2.6"/><circle cx="133" cy="475" r="2.6"/><circle cx="144" cy="475" r="2.6"/>
-      <circle cx="156" cy="475" r="2.6"/><circle cx="167" cy="475" r="2.6"/><circle cx="178" cy="475" r="2.6"/>
-    </g>
-    <rect x="134" y="112" width="32" height="192" rx="3" fill="#2A2622" stroke="#1C1B19" stroke-width="2.5"/>
-    <g stroke="#D8CDBD" stroke-width="2">
-      <path d="M136 280 h28"/><path d="M136 258 h28"/><path d="M136 237 h28"/>
-      <path d="M136 217 h28"/><path d="M136 198 h28"/><path d="M136 180 h28"/>
-      <path d="M136 163 h28"/><path d="M136 147 h28"/><path d="M136 132 h28"/>
-    </g>
-    <g fill="#D8CDBD">
-      <circle cx="150" cy="269" r="3"/><circle cx="150" cy="227" r="3"/><circle cx="150" cy="189" r="3"/>
-      <circle cx="143" cy="140" r="3"/><circle cx="157" cy="140" r="3"/>
-    </g>
-    <path d="M134 112 h32" stroke="#F6EFE7" stroke-width="4"/>
-    <path d="M137 112 C 130 100, 127 84, 128 64 C 129 44, 137 32, 150 32
-             C 163 32, 171 44, 172 64 C 173 84, 170 100, 163 112 Z"
-          fill="#2A2622" stroke="#1C1B19" stroke-width="3"/>
-    <g stroke="#1C1B19" stroke-width="2" fill="#F6EFE7">
-      <path d="M128 56 h-12" stroke-width="3"/><circle cx="112" cy="56" r="6"/>
-      <path d="M127 76 h-12" stroke-width="3"/><circle cx="111" cy="76" r="6"/>
-      <path d="M128 96 h-12" stroke-width="3"/><circle cx="112" cy="96" r="6"/>
-      <path d="M172 56 h12" stroke-width="3"/><circle cx="188" cy="56" r="6"/>
-      <path d="M173 76 h12" stroke-width="3"/><circle cx="189" cy="76" r="6"/>
-      <path d="M172 96 h12" stroke-width="3"/><circle cx="188" cy="96" r="6"/>
-    </g>
-    <g stroke="#C9AE8F" stroke-linecap="round">
-      <path class="gs1" d="M139.5 114 L 124 470" stroke-width="3.2"/>
-      <path class="gs2" d="M143.7 114 L 134 470" stroke-width="2.7"/>
-      <path class="gs3" d="M147.9 114 L 144 470" stroke-width="2.2"/>
-      <path class="gs4" d="M152.1 114 L 156 470" stroke-width="1.8"/>
-      <path class="gs5" d="M156.3 114 L 166 470" stroke-width="1.5"/>
-      <path class="gs6" d="M160.5 114 L 176 470" stroke-width="1.2"/>
-    </g>
-    <g class="hits">
-      <path class="hit" data-s="0" d="M139.5 114 L 124 470" stroke="rgba(0,0,0,0)" stroke-width="16" fill="none" style="pointer-events:stroke"/>
-      <path class="hit" data-s="1" d="M143.7 114 L 134 470" stroke="rgba(0,0,0,0)" stroke-width="16" fill="none" style="pointer-events:stroke"/>
-      <path class="hit" data-s="2" d="M147.9 114 L 144 470" stroke="rgba(0,0,0,0)" stroke-width="16" fill="none" style="pointer-events:stroke"/>
-      <path class="hit" data-s="3" d="M152.1 114 L 156 470" stroke="rgba(0,0,0,0)" stroke-width="16" fill="none" style="pointer-events:stroke"/>
-      <path class="hit" data-s="4" d="M156.3 114 L 166 470" stroke="rgba(0,0,0,0)" stroke-width="16" fill="none" style="pointer-events:stroke"/>
-      <path class="hit" data-s="5" d="M160.5 114 L 176 470" stroke="rgba(0,0,0,0)" stroke-width="16" fill="none" style="pointer-events:stroke"/>
-    </g>
-  </g>
-</svg>
-                </div>
-            </div>
-
-            <div class="lg:col-span-2">
-                <h2 class="text-2xl sm:text-3xl mb-6">Experience</h2>
-                <div class="py-4 border-b-2 border-[#D6C8B8]">
-                    <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-                        <h3 class="text-lg">Software Developer Intern</h3>
-                        <p class="text-xs text-[#6F6055]">June 2026 – September 2026</p>
-                    </div>
-                    <p class="accent text-sm mb-2">IBM — watsonx Orchestrate</p>
-                    <ul class="space-y-1.5">
-                        <li class="text-sm text-[#65564C]">Raised Recall@3 by 55% in a production RAG pipeline (Python, OpenSearch) by adding score normalization and rolling out vector search safely behind feature flags</li>
-                        <li class="text-sm text-[#65564C]">Built an automated retrieval evaluation pipeline that benchmarks 1,000+ labeled queries with NDCG@10 and MRR, with regression checks in CI that replaced manual ranking checks</li>
-                        <li class="text-sm text-[#65564C]">Built a RAG onboarding agent with watsonx Orchestrate ADK and IBM Granite that guides new hires through setup; adopted by the Orchestrate team, cutting onboarding support requests by 45%</li>
-                        <li class="text-sm text-[#65564C]">Built a reusable Python/pytest testing framework covering 80+ watsonx Orchestrate REST endpoints (authentication, error handling, response schemas), now part of the team's CI/CD</li>
-                        <li class="text-sm text-[#65564C]">Placed 3rd of 184 teams at IBM's internal hackathon with a semantic cache (FastAPI, MCP) for an internal LLM coding assistant: 40% cache hit rate and 37% lower latency</li>
-                    </ul>
-                </div>
-                <div class="py-4 border-b-2 border-[#D6C8B8]">
-                    <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-                        <h3 class="text-lg">Software Engineer &amp; Co-Founder</h3>
-                        <p class="text-xs text-[#6F6055]">June 2025 – Present</p>
-                    </div>
-                    <p class="accent text-sm mb-2">Arya Electric LLC</p>
-                    <ul class="space-y-1.5">
-                        <li class="text-sm text-[#65564C]">Built and deployed the full-stack platform (Next.js, TypeScript, PostgreSQL, Twilio) with project portfolios, automated quote requests, and SMS/email notifications, bringing in $30K+ in booked jobs and 25% more inbound leads</li>
-                        <li class="text-sm text-[#65564C]">Built an AI quote-intake system with Claude Haiku that pulls scope, budget, and timeline from customer messages, with Zod-validated output; cut intake processing time by 40%</li>
-                        <li class="text-sm text-[#65564C]">Built a Next.js and Firebase admin dashboard with secure sign-in, image compression, and automated photo management; cut publishing time by 80% and removed manual redeploys</li>
-                    </ul>
-                </div>
-                <div class="py-4 border-b-2 border-[#D6C8B8]">
-                    <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-                        <h3 class="text-lg">Computer Science and Mathematics Tutor</h3>
-                        <p class="text-xs text-[#6F6055]">September 2024 – June 2025</p>
-                    </div>
-                    <p class="accent text-sm mb-2">University of California, Riverside</p>
-                    <ul class="space-y-1.5">
-                        <li class="text-sm text-[#65564C]">Tutored 400+ students over 600+ hours in data structures, algorithms, and C++ systems programming</li>
-                        <li class="text-sm text-[#65564C]">Debugged 100+ student C++ codebases; authored 50+ practice problems adopted by 3 other tutors</li>
-                    </ul>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-    
-    <!-- Skills I've learned -->
-    <section id="skills" class="py-14 sm:py-20 border-t-2 border-[#D6C8B8]">
-    <div class="container mx-auto px-6">
-        <h2 class="text-3xl sm:text-4xl mb-8">What I <span class="accent">work with</span></h2>
-        <div class="card p-7 space-y-4">
-            <p class="text-sm"><span class="yr">LANGUAGES</span><br>Python, C++, C, Rust, Java, JavaScript, TypeScript, SQL, HTML/CSS</p>
-            <p class="text-sm"><span class="yr">FRAMEWORKS</span><br>Next.js, React, Node.js, Express, FastAPI, Tailwind CSS, Leaflet, Jest, pytest, Supertest, GoogleTest</p>
-            <p class="text-sm"><span class="yr">TOOLS</span><br>Git, Linux, OpenSearch, PostgreSQL, MongoDB, SQLite, Firebase, Docker, bcrypt, Twilio, Vercel, CMake, gdb, Valgrind</p>
-            <p class="text-sm"><span class="yr">CONCEPTS</span><br>REST APIs, CI/CD, Unit &amp; E2E Testing, Authentication (JWT, HMAC), RAG &amp; Hybrid Retrieval, Model Context Protocol (MCP)</p>
-        </div>
-    </div>
-</section>
-
-    
-    <!-- How to reach me -->
-
-    
-    <section id="contact" class="py-14 sm:py-20 border-t-2 border-[#D6C8B8]">
-    <div class="container mx-auto px-6">
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl mb-4">Let's <span class="accent">talk</span>.</h2>
-        <p class="text-[#65564C] mb-8 max-w-md">Open to collaboration!</p>
-        <div class="flex flex-wrap gap-4">
-            <a href="mailto:aryamohammadi.dev@gmail.com" class="btn-fill">Email me</a>
-            <a href="https://linkedin.com/in/aryamshahi" target="_blank" rel="noopener noreferrer" class="btn-line">LinkedIn</a>
-            <a href="https://github.com/aryamohammadi" target="_blank" rel="noopener noreferrer" class="btn-line">GitHub</a>
-        </div>
-    </div>
-</section>
-
-    
-    <!-- Random photos -->
-
-    
-    <!-- Bottom of the page -->
-    <footer class="border-t-2 border-[#D6C8B8] py-6">
-        <div class="container mx-auto px-6 flex flex-wrap justify-between gap-2 text-xs text-[#6F6055]">
-            <p>&copy; 2026 Arya Mohammadi</p>
-        </div>
-    </footer>
-
-    
-    <!-- All the JavaScript -->
-    <script src="js/main.js"></script>
+    <div class="base"><span>© 2026 Arya Mohammadi</span><a href="#home">Back to top <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a></div>
+  </footer>
 </body>
-</html> 
+</html>
