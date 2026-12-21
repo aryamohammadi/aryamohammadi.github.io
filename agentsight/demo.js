@@ -22,11 +22,11 @@ contribution:'<circle cx="12" cy="12" r="4.6"/><path d="M2 12h5m10 0h5"/>',close
 const icon=name=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">'+glyph[name]+'</svg>';
 $$('[data-icon]').forEach(i=>i.innerHTML=icon(i.dataset.icon));
 const scenes=[
-  {title:'Two transcripts, one session',desc:'Cursor writes a separate file for each subagent. Arya’s discovery logic counts only the parent, so delegated work stays in the same session.',tag:'',target:0,ms:6100},
-  {title:'A subagent update refreshes the session',desc:'Only the subagent file changes, 120 seconds later. AgentSight uses the newest file time to refresh the cached session. The session count stays at one.',tag:'Cache refreshed',target:1,ms:6300},
-  {title:'One ID across two workspaces',desc:'Cursor saved the same session ID under both repo and empty-window. AgentSight keeps the project copy even when the empty-window file is newer.',tag:'2 copies · 1 kept',target:0,ms:6400},
-  {title:'A read-only lookup adds session details',desc:'Arya’s code matches the transcript ID to Cursor’s SQLite records. That gives AgentSight the model, working directory and exact session duration.',tag:'Read-only lookup',target:2,ms:6400},
-  {title:'The database goes offline',desc:'When Cursor’s database is missing or locked, AgentSight still shows the prompt and delegated work. The fields that depend on SQLite stay empty.',tag:'Transcript only',target:2,ms:6200}
+  {title:'Two transcripts, one session',desc:'Cursor gives each subagent its own file. I wrote the discovery logic to count only the parent transcript, so the session appears once.',tag:'',target:0,ms:6100},
+  {title:'What if only the subagent writes?',desc:'The subagent writes again 120 seconds later. I check both timestamps so AgentSight refreshes the session even when the parent file hasn’t changed.',tag:'Cache refreshed',target:1,ms:6300},
+  {title:'One session ID, two workspaces',desc:'Cursor saved the same session in repo and empty-window. I keep the project copy even when the empty-window file is newer.',tag:'2 copies · 1 kept',target:0,ms:6400},
+  {title:'A read-only SQLite lookup',desc:'I use the transcript ID to find the matching record in Cursor’s database. That gives me the model, workspace and session duration.',tag:'Read-only lookup',target:2,ms:6400},
+  {title:'What if the database is missing?',desc:'I made the SQLite lookup optional. If the database is missing or locked, you still see the prompt and the subagent’s work.',tag:'Transcript only',target:2,ms:6200}
 ];
 const controls=$$('.steps button'), nodes=$$('.node'), wires=$('#wires'), stage=$('.stage'), hero=$('#theater');
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -138,8 +138,12 @@ function show(index,{guided=false,finish=false,initial=false,intro=false}={}){
  $('#fileChild').textContent=index===1?'Modified +'+s.updated+'s':shorten(childID)+'.jsonl';
  $('#tag').textContent=intro?'Before PR #149':finish?'Session restored':data.tag;
  $('#tag').classList.toggle('warn',index===4);
- $('#summary').textContent=intro?'Why Cursor sessions were missing':finish?'One session, ready to inspect':data.title;
- $('#desc').textContent=intro?'AgentSight couldn’t read Cursor’s network messages. Arya and Alec made existing sessions visible by reading the files Cursor already saved.':finish?'With the database back online, AgentSight can show the model, duration and workspace again. Arya’s discovery and enrichment work shipped in PR #149 with Alec Asdourian.':data.desc;
+ $('#summary').textContent=intro?'Why Cursor sessions were missing':finish?'What we shipped in PR #149':data.title;
+ $('#desc').textContent=intro
+   ?'We couldn’t trace Cursor’s API calls, so we used the files Cursor already saves.'
+   :finish
+     ?'Alec Asdourian and I added Cursor support to AgentSight. I built session discovery and the read-only SQLite lookup in Rust.'
+     :data.desc;
  populate();
  if(!initial){animate($('.copy'));animate($('#tag'));animate($('.report-content'));animate(core,'lightup')}
  if(index===3&&!guided)stepTimer=setTimeout(finishLookup,motion.matches?0:970);

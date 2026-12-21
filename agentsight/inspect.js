@@ -23,19 +23,19 @@ function showCode(){
  openInfo('Merged Rust · PR #149',scenes[n].title,'<p>'+scenes[n].desc+'</p><p><code>'+link(src.link,src.module)+'</code></p><pre tabindex="0">'+lines+'</pre>'+srcLink(src.link,'Open original code')+' &nbsp; &nbsp; '+srcLink(src.test,'See the test')+'<p class="fine">From AgentSight commit a13b5a6 under the '+link('LICENSE-AGENTSIGHT.txt','MIT license')+'.</p>');
 }
 function contribution(){
- openInfo('Open source · Merged August 10, 2026','Arya Mohammadi’s contribution',
- '<p>AgentSight’s network capture couldn’t read Cursor’s API calls. Arya and Alec Asdourian added support by reading the session files Cursor already saves on disk. Users can now run <code>agentsight top</code> without launching Cursor through a recorder or using <code>sudo</code>.</p>'+
- '<p><strong>Arya built '+link(fork+'8','session discovery')+'.</strong> He identified parent transcripts, made subagent writes refresh the cache and resolved duplicate session IDs across workspaces.</p>'+
- '<p><strong>Arya also built the '+link(fork+'14','read-only SQLite lookup')+'.</strong> It uses Cursor’s composer ID to add the model, session timing and working directory. He covered the behavior with '+link(fork+'20','filesystem tests')+' and '+link(fork+'16','documented the integration')+'.</p>'+
- '<p><strong>Alec implemented '+link(fork+'10','transcript parsing')+' and '+link(fork+'12','the agentvis integration')+'.</strong> The two co-authored the upstream pull request, which Arya opened.</p>'+
- srcLink(prURL,'Read merged PR #149')+'<p class="fine">This interactive diagram illustrates the feature with sample data. The network capture limitations are explained in '+link(upstream+'docs/agents.md#ide-based-agents-cursor-antigravity-windsurf','the project documentation')+'.</p>');
+ openInfo('Open source · Merged August 10, 2026','What I built',
+ '<p>Alec Asdourian and I added Cursor support to AgentSight. We couldn’t trace Cursor’s API calls, so we used its local files. You can now inspect past sessions with <code>agentsight top</code> without launching a recorder or using <code>sudo</code>.</p>'+
+ '<p><strong>I built '+link(fork+'8','session discovery')+' in Rust.</strong> I count each parent session once, check for updates from subagents and resolve duplicate session IDs across workspaces.</p>'+
+ '<p><strong>I added a '+link(fork+'14','read-only SQLite lookup')+'.</strong> I use Cursor’s composer ID to find the model, workspace and session timestamps. If the database is unavailable, the transcript still works on its own.</p>'+
+ '<p>I also '+link(fork+'20','tested the session counts')+' and '+link(fork+'16','documented the integration')+'. Alec built the '+link(fork+'10','transcript parser')+' and '+link(fork+'12','agentvis integration')+'. We co-authored PR #149.</p>'+
+ srcLink(prURL,'Read merged PR #149')+'<p class="fine">This demo uses sample data from our tests. The '+link(upstream+'docs/agents.md#ide-based-agents-cursor-antigravity-windsurf','AgentSight documentation')+' explains why network capture misses Cursor sessions.</p>');
 }
 function fixtureInfo(){
- openInfo('Sample data','What the demo runs',
- '<p>This is a browser simulation of the Rust logic in PR #149. It uses the prompt, IDs and SQLite query results from the merged tests. It never reads your Cursor files or connects to a live agent.</p>'+
- '<p><strong>Discovery</strong> combines the parent and delegated files. The update scenario advances only the child’s modification time by 120 seconds. The duplicate scenario adds an <code>empty-window</code> copy with the same ID.</p>'+
- '<p><strong>Enrichment</strong> matches the ID to saved data from <code>composerHeaders</code> and <code>cursorDiskKV</code>. The database test spans 200,000 milliseconds. When the database is disconnected, only transcript data remains.</p>'+
- '<p>The output panel summarizes the fields available to <code>agentsight top</code>. The layout is original to this demo.</p>'+
+ openInfo('Sample data','How I built this demo',
+ '<p>I used the prompt, IDs and SQLite results from our tests to simulate the Rust logic in your browser. The demo never reads your Cursor files or connects to a live agent.</p>'+
+ '<p><strong>Session discovery.</strong> I start with a parent transcript and a subagent file. To test cache refreshes, I advance only the subagent’s timestamp by 120 seconds. To test duplicates, I add a copy with the same ID under <code>empty-window</code>.</p>'+
+ '<p><strong>SQLite lookup.</strong> I match the session ID to test records from <code>composerHeaders</code> and <code>cursorDiskKV</code>. The two timestamps are 3 minutes and 20 seconds apart. In the final scenario, I remove the database to show what the transcripts alone can tell us.</p>'+
+ '<p>I designed the output panel to summarize what <code>agentsight top</code> can display.</p>'+
  srcLink(native+'#L1046-L1078','SQLite fixture')+' &nbsp; &nbsp; '+srcLink(native+'#L1176-L1222','Session assertions'));
 }
 function table(s){
@@ -51,21 +51,21 @@ function inspect(which){
  const head=fixture[parentID];
  if(which===0){
    openInfo('Cursor source · JSONL','Parent transcript',
-     '<p>AgentSight recognizes the parent because the file name matches its enclosing folder. The name also supplies the composer ID for the database lookup.</p>'+
+     '<p>I identify the parent by matching the file name, without its extension, to the folder name. That same ID lets me find the session in SQLite.</p>'+
      codeBlock(files[0].path)+'<p>The test has one user request.</p>'+codeBlock(JSON.stringify(files[0].record,null,2))+
-     (scene===2?'<p>Another file has the same ID. The workspace under <code>repo</code> takes priority over this copy.</p>'+codeBlock(files[2].path):'')+
+     (scene===2?'<p>This file has the same ID. I give the copy in <code>repo</code> priority because it belongs to a project.</p>'+codeBlock(files[2].path):'')+
      srcLink(source[scene===2?2:0].link,'View discovery code'));
  }else if(which===1){
    openInfo('Cursor source · JSONL','Subagent transcript',
-     '<p>Cursor stores a delegated run in a subfolder of the parent session. Its file contributes to the session’s latest modification time.</p>'+
+     '<p>Cursor saves each subagent’s transcript under the parent session. I use the latest timestamp across those files to decide when the session needs a refresh.</p>'+
      codeBlock(files[1].path)+codeBlock('Parent file         +0s\nSubagent file       +'+files[1].time+'s\nSession updated     +'+s.updated+'s\nSessions found       '+active.count)+
      '<p>'+(scene===1?'The child changed after the parent. On the next scan, AgentSight refreshes the parent even though its own transcript is unchanged.':'In the subagent update scenario, only this file changes. Both files still belong to one session.')+'</p>'+
      srcLink(source[1].test,'See the filesystem test'));
  }else if(which===2){
    openInfo('Cursor source · SQLite','state.vscdb',
-     '<p>'+(scene===4?'The database is unavailable in this scenario. AgentSight skips this step and returns the session it already parsed.':'AgentSight opens Cursor’s local database in read-only mode. It uses indexed queries to find the session by its composer ID.')+'</p>'+
+     '<p>'+(scene===4?'The database is unavailable here. I skip the lookup and keep the session we already parsed.':'I open Cursor’s database in read-only mode and use indexed queries to find the session by its composer ID.')+'</p>'+
      (scene===4?'':codeBlock('composerId\n'+parentID+'\n\ncomposerHeaders\n  createdAt       '+head.header[0]+' ms\n  lastUpdatedAt   '+head.header[1]+' ms\n\ncursorDiskKV\n  modelName       '+head.composer.modelConfig.modelName+'\n  fsPath          '+head.composer.workspaceIdentifier.uri.fsPath)+
-     '<p>The two timestamps are '+formatDuration(head.header[1]-head.header[0])+' apart. Separate lookups let AgentSight read the model even if the timing record is missing.</p>')+
+     '<p>The two timestamps are '+formatDuration(head.header[1]-head.header[0])+' apart. I look up the model separately so it still appears if the timestamps are missing.</p>')+
      srcLink(native+'#L209-L277','View the read-only lookup'));
  }else{
    const summary={session_id:s.id,prompt:s.prompt,subagents:s.children.length,model:s.model||null,duration_ms:s.ms??null,cwd:s.path||null};
@@ -75,8 +75,8 @@ function inspect(which){
  }
 }
 $('#video').addEventListener('click',()=>{
-  openInfo('33 seconds · Silent video','Bringing Cursor into AgentSight',
-    '<video src="demo.mp4" poster="preview.jpg" controls muted autoplay playsinline preload="metadata" aria-label="The Cursor contribution in 33 seconds"><track kind="captions" srclang="en" label="English" src="captions.vtt"></video><a class="secondary" href="demo.mp4" download="AgentSight-Cursor-Arya-Mohammadi.mp4">Download MP4</a>');
+  openInfo('33 seconds · Silent video','How I helped add Cursor support to AgentSight',
+    '<video src="demo.mp4?v=2" poster="preview.jpg?v=2" controls muted autoplay playsinline preload="metadata" aria-label="How I helped add Cursor support in 33 seconds"><track kind="captions" srclang="en" label="English" src="captions.vtt?v=2"></video><a class="secondary" href="demo.mp4?v=2" download="AgentSight-Cursor-Arya-Mohammadi.mp4">Download MP4</a>');
   modal.classList.add('cinema');
 });
 function openLinkedVideo(){

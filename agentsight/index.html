@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Cursor sessions in AgentSight · Arya Mohammadi</title>
-  <meta name="description" content="An interactive tour of Arya Mohammadi’s Cursor session discovery and SQLite enrichment work in AgentSight. Explore the test cases behind merged PR #149.">
+  <meta name="description" content="I helped add Cursor support to AgentSight. See how I used Rust and SQLite to find sessions, avoid double counting and keep subagent updates visible.">
   <link rel="canonical" href="https://aryamohammadi.github.io/agentsight/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bringing Cursor into AgentSight · Arya Mohammadi">
-  <meta property="og:description" content="Explore the Rust and SQLite changes that made Cursor sessions visible in AgentSight. Try the interactive demo or watch the 33-second walkthrough.">
+  <meta property="og:title" content="How I helped add Cursor support to AgentSight">
+  <meta property="og:description" content="I built session discovery and a read-only SQLite lookup for Cursor. Try the interactive demo or watch the 33-second walkthrough.">
   <meta property="og:url" content="https://aryamohammadi.github.io/agentsight/">
-  <meta property="og:image" content="https://aryamohammadi.github.io/agentsight/preview.jpg">
+  <meta property="og:image" content="https://aryamohammadi.github.io/agentsight/preview.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="675">
-  <meta property="og:image:alt" content="Bringing Cursor into AgentSight, a demo of session discovery and SQLite enrichment by Arya Mohammadi">
+  <meta property="og:image:alt" content="Cursor session files and a local database feeding into AgentSight">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="bold.woff" as="font" type="font/woff" crossorigin>
@@ -22,8 +22,8 @@
   <script defer src="fixture.js"></script>
   <script defer src="source.js"></script>
   <script defer src="model.js"></script>
-  <script defer src="demo.js"></script>
-  <script defer src="inspect.js"></script>
+  <script defer src="demo.js?v=2"></script>
+  <script defer src="inspect.js?v=2"></script>
 </head>
 <body>
   <header class="top"><div class="shell nav">
@@ -36,7 +36,7 @@
     <div class="hero">
       <div class="intro">
         <h1>Cursor sessions in AgentSight</h1>
-        <div class="byline"><button id="credits" title="View the contribution breakdown">Arya Mohammadi</button><span class="separator">/</span><span>Session discovery &amp; SQLite enrichment</span></div>
+        <div class="byline"><button id="credits" title="See what I built">Arya Mohammadi</button><span class="separator">/</span><span>Session discovery &amp; SQLite enrichment</span></div>
       </div>
       <div class="playback"><button id="play" class="primary"><i data-icon="play"></i>Play demo</button><button id="reset" title="Reset demo" aria-label="Reset demo" class="secondary square"><i data-icon="restart"></i></button></div>
     </div>
@@ -59,7 +59,7 @@
           </div>
         </div>
         <div class="core-wrap">
-          <button id="core" aria-label="Explore Arya’s contribution" title="How the integration works"><img class="engine" alt="" src="engine.svg" width="440" height="400"></button>
+          <button id="core" aria-label="Explore what I built" title="How the integration works"><img class="engine" alt="" src="engine.svg" width="440" height="400"></button>
           <div id="tag"></div>
         </div>
         <div class="outlet">
@@ -92,7 +92,7 @@
     </section>
     <footer>
       <span><i data-icon="flask"></i>Interactive simulation with <button id="testdata">PR test data</button></span>
-      <div class="more"><button id="video"><i data-icon="film"></i>Watch 33s video</button><button id="about"><i data-icon="contribution"></i>Contribution details</button></div>
+      <div class="more"><button id="video"><i data-icon="film"></i>Watch 33s video</button><button id="about"><i data-icon="contribution"></i>What I built</button></div>
     </footer>
   </main>
   <dialog id="info" aria-labelledby="info-title">
