@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Cursor sessions in AgentSight · Arya Mohammadi</title>
+  <meta name="description" content="An interactive tour of Arya Mohammadi’s Cursor session discovery and SQLite enrichment work in AgentSight. Explore the test cases behind merged PR #149.">
+  <link rel="canonical" href="https://aryamohammadi.github.io/agentsight/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bringing Cursor into AgentSight · Arya Mohammadi">
+  <meta property="og:description" content="Explore the Rust and SQLite changes that made Cursor sessions visible in AgentSight. Try the interactive demo or watch the 33-second walkthrough.">
+  <meta property="og:url" content="https://aryamohammadi.github.io/agentsight/">
+  <meta property="og:image" content="https://aryamohammadi.github.io/agentsight/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="Bringing Cursor into AgentSight, a demo of session discovery and SQLite enrichment by Arya Mohammadi">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="fixture.js"></script>
+  <script defer src="source.js"></script>
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+  <script defer src="inspect.js"></script>
+</head>
+<body>
+  <header class="top"><div class="shell nav">
+    <div class="identity"><img alt="" src="mark.svg" width="34" height="25"><span>AgentSight</span><span class="cross" aria-hidden="true">×</span><i data-icon="cursor"></i><span>Cursor</span></div>
+    <div class="links"><a class="portfolio" href="../#agentsight">Portfolio</a><span class="merged"><i data-icon="merge"></i>Merged</span>
+      <a class="secondary github" href="https://github.com/eunomia-bpf/agentsight/pull/149" target="_blank" rel="noopener noreferrer"><i data-icon="github"></i><span>PR #149</span></a>
+    </div>
+  </div></header>
+  <main class="shell">
+    <div class="hero">
+      <div class="intro">
+        <h1>Cursor sessions in AgentSight</h1>
+        <div class="byline"><button id="credits" title="View the contribution breakdown">Arya Mohammadi</button><span class="separator">/</span><span>Session discovery &amp; SQLite enrichment</span></div>
+      </div>
+      <div class="playback"><button id="play" class="primary"><i data-icon="play"></i>Play demo</button><button id="reset" title="Reset demo" aria-label="Reset demo" class="secondary square"><i data-icon="restart"></i></button></div>
+    </div>
+    <section class="theater" aria-label="Interactive walkthrough of Cursor sessions" id="theater" data-scene="0">
+      <div class="stage">
+        <div class="stars"></div>
+        <svg id="wires" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+        <div class="inlet">
+          <div class="cap">Cursor sources</div>
+          <div class="inputs">
+            <button data-inspect="0" class="node parent" title="Inspect the parent transcript">
+              <i class="tile" data-icon="doc"></i><span><b>Parent transcript</b><code id="fileParent">abc…abc.jsonl</code></span>
+            </button>
+            <button data-inspect="1" class="node child" title="Inspect the delegated transcript">
+              <i class="tile" data-icon="branch"></i><span><b>Subagent</b><code id="fileChild">def…def.jsonl</code></span>
+            </button>
+            <button data-inspect="2" class="node db" title="Inspect the sample database">
+              <i class="tile" data-icon="database"></i><span><b id="dbLabel">State database</b><code id="dbFile">state.vscdb</code></span>
+            </button>
+          </div>
+        </div>
+        <div class="core-wrap">
+          <button id="core" aria-label="Explore Arya’s contribution" title="How the integration works"><img class="engine" alt="" src="engine.svg" width="440" height="400"></button>
+          <div id="tag"></div>
+        </div>
+        <div class="outlet">
+          <div class="cap">AgentSight output</div>
+          <button class="report" data-inspect="3" title="Inspect the session result">
+            <span class="command"><i data-icon="terminal"></i><code>agentsight top</code><i class="expand" data-icon="expand"></i></span>
+            <span class="report-content">
+              <span class="title"><i data-icon="cursor"></i>Cursor <span class="status" id="count">1 session</span></span>
+              <span id="prompt"></span>
+              <span class="metrics">
+                <span><span>Model</span><b id="model"></b></span>
+                <span><span>Duration</span><b id="duration"></b></span>
+                <span><span>Workspace</span><code id="workspace"></code></span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+      <nav class="steps" aria-label="Choose a scenario">
+        <button data-step="0" aria-pressed="true"><i data-icon="scan"></i><span>Discovery</span></button>
+        <button data-step="1"><i data-icon="branch"></i><span>Subagent update</span></button>
+        <button data-step="2"><i data-icon="copy"></i><span>Deduplication</span></button>
+        <button data-step="3"><i data-icon="database"></i><span>SQLite lookup</span></button>
+        <button data-step="4"><i data-icon="offline"></i><span>Offline fallback</span></button>
+      </nav>
+      <div class="explain">
+        <div class="copy" aria-live="polite" aria-atomic="true"><h2 id="summary"></h2><p id="desc"></p></div>
+        <button id="viewcode" class="secondary"><i data-icon="code"></i>View Rust</button>
+      </div>
+    </section>
+    <footer>
+      <span><i data-icon="flask"></i>Interactive simulation with <button id="testdata">PR test data</button></span>
+      <div class="more"><button id="video"><i data-icon="film"></i>Watch 33s video</button><button id="about"><i data-icon="contribution"></i>Contribution details</button></div>
+    </footer>
+  </main>
+  <dialog id="info" aria-labelledby="info-title">
+    <div class="modal-top"><span id="infotype"></span><button class="square secondary" aria-label="Close" title="Close" id="close"><i data-icon="close"></i></button></div>
+    <div class="modal-body"><h2 id="info-title"></h2><div id="info-content"></div></div>
+  </dialog>
+</body>
+</html>

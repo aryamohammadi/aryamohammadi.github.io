@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Bringing Cursor into AgentSight. AgentSight couldn’t capture Cursor’s API calls, so the team used Cursor’s local files.
+
+00:00:04.600 --> 00:00:10.200
+Two transcripts, one session. AgentSight links a subagent’s work to the parent prompt “check the build.”
+
+00:00:10.200 --> 00:00:15.400
+Only the subagent file changes 120 seconds later. AgentSight refreshes the same session.
+
+00:00:15.400 --> 00:00:19.200
+A read-only SQLite lookup matches the session by composer ID.
+
+00:00:19.200 --> 00:00:22.100
+The test data shows Claude Sonnet 4.6, /work/repo, and 3 minutes 20 seconds.
+
+00:00:22.100 --> 00:00:27.350
+If the database is missing, AgentSight keeps the prompt and delegated activity.
+
+00:00:27.350 --> 00:00:33.000
+Arya Mohammadi built Cursor session discovery and SQLite enrichment. PR #149, co-authored with Alec Asdourian, merged August 10, 2026.

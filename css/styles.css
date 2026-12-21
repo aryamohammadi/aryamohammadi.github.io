@@ -149,6 +149,61 @@ h1, h2, h3 {
     .card.lift { transform: none !important; opacity: 1 !important; }
 }
 
+/* The demo stays on its own page. Load the video only when a visitor plays it. */
+#agentsight {
+    grid-column: 1 / -1;
+    display: grid;
+    align-items: center;
+    gap: 1.5rem;
+    scroll-margin-top: 6rem;
+}
+#agentsight > * { min-width: 0; }
+/* A deep link needs the final card position even while the project grid lifts. */
+#agentsight:target, #agentsight:focus-within {
+    transform: none;
+    opacity: 1;
+    transition: none;
+}
+.agentsight-release { text-decoration: underline; text-underline-offset: .2em; }
+#agentsight video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #090b10;
+    border-radius: 12px;
+}
+#agentsight figcaption {
+    margin-top: .5rem;
+    font-size: .8125rem;
+    color: var(--soft);
+}
+.agentsight-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .625rem 1.25rem;
+    margin-top: 1.25rem;
+}
+.agentsight-links a { font-size: .9rem; }
+.agentsight-links .btn-fill { padding: .65rem 1.2rem; }
+.agentsight-pr {
+    padding: .6rem 0;
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: .25em;
+}
+.agentsight-pr:hover { color: var(--ink); }
+@media (min-width: 48rem) {
+    #agentsight { grid-template-columns: 1fr 1fr; gap: clamp(1.75rem, 4vw, 4rem); }
+}
+@media (max-width: 30rem) {
+    #agentsight { padding: 1.25rem; gap: 1.25rem; }
+    .agentsight-links { column-gap: 1rem; }
+    .agentsight-links .btn-fill { padding-inline: .95rem; }
+}
+
 /* Guitar and dumbbell: interactive, sound on deliberate touch only. */
 .guitar { display: block; width: 100%; height: auto; overflow: visible; }
 

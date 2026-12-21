@@ -158,12 +158,27 @@
                 <p class="stack">Next.js &middot; TypeScript &middot; PostgreSQL &middot; Twilio</p>
             </a>
 
-            <a href="https://github.com/eunomia-bpf/agentsight/pull/149" target="_blank" rel="noopener noreferrer" class="card lift block p-7 group" style="grid-column: 1 / -1;">
-                <p class="yr">2026 &middot; OPEN SOURCE</p>
-                <h3 class="text-xl mb-2">AgentSight <span class="arrow" aria-hidden="true">&rarr;</span></h3>
-                <p class="text-sm text-[#65564C] mb-3">Co-built the first IDE integration for a 700+ star open-source AI-agent observability platform: a read-only SQLite tracing backend that recovers model, latency, and token usage from Cursor's 500 MB database, plus zero-config Cursor session discovery in the published agent-session Rust crate without breaking its API. Merged in PR #149 with 15 new tests and released in v1.0.4.</p>
-                <p class="stack">Rust &middot; SQLite &middot; Python &middot; Merged upstream</p>
-            </a>
+            <article id="agentsight" class="card lift no-link p-7" aria-labelledby="agentsight-title">
+                <div>
+                    <p class="yr">2026 &middot; OPEN SOURCE</p>
+                    <h3 class="text-xl mb-2" id="agentsight-title">AgentSight</h3>
+                    <p class="text-sm text-[#65564C] mb-3">I co-built Cursor support for AgentSight, an open-source tool for tracing AI agents. I wrote the Rust code that discovers sessions without double-counting subagents and reads the model, duration, and workspace from Cursor’s SQLite database in read-only mode.</p>
+                    <p class="stack">Rust &middot; SQLite &middot; Python &middot; Released in <a href="https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.4" target="_blank" rel="noopener noreferrer" class="agentsight-release">v1.0.4</a></p>
+                    <div class="agentsight-links">
+                        <a class="btn-fill" href="agentsight/">Explore demo</a>
+                        <a class="agentsight-pr" href="https://github.com/eunomia-bpf/agentsight/pull/149" target="_blank" rel="noopener noreferrer">View PR #149</a>
+                    </div>
+                </div>
+                <figure>
+                    <video controls playsinline muted preload="none" poster="agentsight/preview.jpg"
+                           width="1600" height="900" aria-label="Bringing Cursor into AgentSight, a 33-second walkthrough">
+                        <source src="agentsight/demo.mp4" type="video/mp4">
+                        <track kind="captions" label="English" srclang="en" src="agentsight/captions.vtt">
+                        <a href="agentsight/demo.mp4">Watch the AgentSight walkthrough</a>
+                    </video>
+                    <figcaption>33-second walkthrough &middot; Sample session</figcaption>
+                </figure>
+            </article>
 
             <a href="https://ucr-housing-frontend.vercel.app/" target="_blank" rel="noopener noreferrer" class="card lift block p-7 group">
                 <p class="yr">2024</p>
