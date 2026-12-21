@@ -4,29 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arya Mohammadi | Software Engineer</title>
-    <meta name="description" content="Arya Mohammadi - Mathematics &amp; Computer Science student at UC San Diego. Previously a Software Developer Intern at IBM, building full-stack and AI-integrated systems.">
+    <meta name="description" content="Arya Mohammadi - UC San Diego Math &amp; CS student, Brickt and Arya Electric co-founder, and former IBM Software Developer Intern. Try my Brickt and AgentSight demos.">
     <meta name="keywords" content="Arya Mohammadi, UCSD, Computer Science, Mathematics, IBM, watsonx, Brickt, Arya Electric, Full-Stack Developer, RAG, React, Next.js, TypeScript, Node.js, Python, Rust, C++, Software Engineer">
     <meta name="author" content="Arya Mohammadi">
     <meta name="theme-color" content="#ffffff">
 
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Arya Mohammadi | Software Engineer">
-    <meta property="og:description" content="Mathematics &amp; Computer Science student at UC San Diego. Previously a Software Developer Intern at IBM, building full-stack and AI-integrated systems.">
+    <meta property="og:description" content="UC San Diego Math &amp; CS student, Brickt and Arya Electric co-founder, and former IBM Software Developer Intern. Try my Brickt and AgentSight demos.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://aryamohammadi.github.io">
-    <meta property="og:image" content="https://aryamohammadi.github.io/images/arya-illustration.webp">
+    <meta property="og:image" content="https://aryamohammadi.github.io/images/arya-headshot.webp">
 
-    <meta property="og:image:alt" content="Illustrated portrait of Arya Mohammadi">
+    <meta property="og:image:width" content="1023">
+    <meta property="og:image:height" content="1537">
+    <meta property="og:image:alt" content="Arya Mohammadi">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Arya Mohammadi | Software Engineer">
-    <meta name="twitter:description" content="Mathematics &amp; Computer Science student at UC San Diego. Previously a Software Developer Intern at IBM, building full-stack and AI-integrated systems.">
-    <meta name="twitter:image" content="https://aryamohammadi.github.io/images/arya-illustration.webp">
+    <meta name="twitter:description" content="UC San Diego Math &amp; CS student, Brickt and Arya Electric co-founder, and former IBM Software Developer Intern. Try my Brickt and AgentSight demos.">
+    <meta name="twitter:image" content="https://aryamohammadi.github.io/images/arya-headshot.webp">
 
-    <link rel="icon" type="image/webp" href="images/arya-illustration.webp">
-    <link rel="apple-touch-icon" href="images/arya-illustration.webp">
-    <link rel="preload" as="image" href="images/arya-portrait.webp" type="image/webp" fetchpriority="high">
+    <meta name="twitter:image:alt" content="Arya Mohammadi">
+
+    <link rel="icon" type="image/webp" href="images/arya-headshot.webp">
+    <link rel="apple-touch-icon" href="images/arya-headshot.webp">
+    <link rel="preload" as="image" href="images/arya-headshot.webp" type="image/webp" fetchpriority="high">
     <link rel="canonical" href="https://aryamohammadi.github.io/">
 
     <!-- Structured data for search engines -->
@@ -36,7 +40,7 @@
         "@type": "Person",
         "name": "Arya Mohammadi",
         "url": "https://aryamohammadi.github.io/",
-        "image": "https://aryamohammadi.github.io/images/arya-illustration.webp",
+        "image": "https://aryamohammadi.github.io/images/arya-headshot.webp",
         "affiliation": {
             "@type": "CollegeOrUniversity",
             "name": "University of California, San Diego"
@@ -50,7 +54,7 @@
     </script>
 
     <link rel="preload" href="agentsight/bold.woff" as="font" type="font/woff" crossorigin>
-    <link rel="stylesheet" href="css/styles.css?v=portfolio-2">
+    <link rel="stylesheet" href="css/styles.css?v=portfolio-3">
     <script src="js/main.js?v=portfolio-2" defer></script>
 </head>
 <body id="home">
@@ -68,68 +72,94 @@
       <h1 id="intro">Arya <span>Mohammadi</span></h1>
       <p>I build developer tools and software for construction teams.<br> Math &amp; CS at UC San Diego. <a href="#experience">Previously&nbsp;at&nbsp;IBM</a>.</p>
       <div class="portrait">
-        <img src="images/arya-portrait.webp" width="1163" height="2048" alt="Arya Mohammadi seated at a table reflected in a mirror" fetchpriority="high">
+        <img src="images/arya-headshot.webp" width="1023" height="1537" alt="Arya Mohammadi" fetchpriority="high">
       </div>
     </section>
 
     <section id="projects" aria-label="Projects">
+      <article id="brickt" aria-labelledby="brickt-title">
+        <div class="feature-head">
+          <div class="category">Co-founder<span>Aug 2026 – Present</span></div>
+          <h2 id="brickt-title">Brickt</h2>
+          <div class="actions">
+            <a href="brickt/#watch" class="watch" aria-label="Watch 30s · Brickt"><svg class="play" aria-hidden="true" viewBox="0 0 14 16"><path fill="currentColor" d="M2 1 14 8 2 15Z"/></svg> Watch 30s</a>
+            <a href="brickt/" class="link" aria-label="Try the demo · Brickt">Try the demo <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+          </div>
+        </div>
+        <div class="feature">
+          <h3>One job.<br>Two private bids.</h3>
+          <div class="story">
+            <p>I co-founded Brickt, a construction management app. I built the server-side permissions that let a general contractor compare offers while keeping each subcontractor’s price private. Try opening the same bid as two different companies in the simulation.</p>
+            <p>I led development from design to staging in seven weeks. Our team of three used AI coding agents for implementation and debugging, with peer review and automated checks in CI.</p>
+            <p class="caption">TypeScript · Next.js · React · Node.js · Express · PostgreSQL</p>
+          </div>
+        </div>
+      </article>
       <article id="agentsight" aria-labelledby="agentsight-title">
         <div class="feature-head">
-          <span class="category">Open source</span>
+          <div class="category">Open source<span>Cursor IDE support</span></div>
           <h2 id="agentsight-title">AgentSight</h2>
           <div class="actions">
-            <a href="agentsight/#watch" class="watch"><svg class="play" aria-hidden="true" viewBox="0 0 14 16"><path fill="currentColor" d="M2 1 14 8 2 15Z"/></svg> Watch 33s</a>
-            <a href="agentsight/" class="link">Try the demo <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+            <a href="agentsight/#watch" class="watch" aria-label="Watch 33s · AgentSight"><svg class="play" aria-hidden="true" viewBox="0 0 14 16"><path fill="currentColor" d="M2 1 14 8 2 15Z"/></svg> Watch 33s</a>
+            <a href="agentsight/" class="link" aria-label="Try the demo · AgentSight">Try the demo <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
           </div>
         </div>
         <div class="feature">
           <h3>Two transcripts.<br>One session.</h3>
           <div class="story">
-            <p>I co-built Cursor support for AgentSight, an open-source tool for tracing AI agents. Cursor writes a separate transcript for each subagent. My Rust code counts the parent session once, even when only a subagent is active.</p>
-            <p>I also added a read-only SQLite lookup for the model, duration and workspace.</p>
-            <div class="links"><a class="link" href="https://github.com/eunomia-bpf/agentsight/pull/149">Merged PR #149 <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a><a class="link" href="https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.4">Release v1.0.4 <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a></div>
+            <p>I co-built Cursor support for AgentSight, an open-source tool for tracing AI agents. Cursor writes a separate transcript for each subagent. My Rust code discovers sessions automatically and keeps the parent session up to date without counting it twice.</p>
+            <p>To trace sessions without eBPF, I built a read-only SQLite backend. Indexed queries retrieve model IDs and session timing from Cursor’s 500 MB database, plus token counts for older sessions that recorded them.</p>
+            <p>I preserved the existing API of the Rust library <code>agent-session</code>, fixed a packaging issue that blocked CI and added 15 automated tests.</p>
+            <p class="caption">Rust · SQLite · Python</p>
+            <div class="links">
+              <a class="link" href="https://github.com/eunomia-bpf/agentsight/pull/149">Merged PR #149 <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+              <a class="link" href="https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.4">Release v1.0.4 <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+              <a class="link" href="https://github.com/eunomia-bpf/agentsight" aria-label="AgentSight on GitHub">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+            </div>
           </div>
         </div>
       </article>
-      <section class="projects-list" aria-labelledby="more-title">
-        <h2 class="section-title" id="more-title">More projects</h2>
-        <article class="project">
-          <div class="project-title"><h3>Arya Electric</h3><p class="caption">2025</p></div>
-          <div class="description"><p>I built the site our electrical contracting business uses to take quote requests. Customers describe a job in English, Spanish or Persian, and we get the details by text and email.</p><p class="caption">Next.js · Claude Haiku · Twilio</p></div>
-          <div class="links"><a class="link" href="https://aryaelectric.com/" aria-label="Arya Electric live site">Live site <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a><a class="link" href="https://github.com/aryamohammadi/AryaElectricProject-Demo">How it works <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a></div>
-        </article>
-        <article class="project">
-          <div class="project-title"><h3>Brickt</h3><p class="caption">2026</p></div>
-          <div class="description"><p>Two subcontractors can bid on the same job without seeing each other’s prices. I built the server-side permissions. Our team of three took the app from idea to staging in seven weeks.</p><p class="caption">TypeScript · React · PostgreSQL</p></div>
-          <div class="links"><span class="caption">Private project</span></div>
-        </article>
-        <article class="project">
-          <div class="project-title"><h3>DormDuos</h3><p class="caption">2024</p></div>
-          <div class="description"><p>I started a housing community for 500+ UC Riverside students, then built a marketplace where they could find rooms and roommates.</p><p class="caption">React · Express · MongoDB</p></div>
-          <div class="links"><a class="link" href="https://ucr-housing-frontend.vercel.app/" aria-label="DormDuos live site">Live site <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a><a class="link" href="https://github.com/aryamohammadi/Dormduos" aria-label="DormDuos on GitHub">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a></div>
-        </article>
-        <article class="project">
-          <div class="project-title"><h3>Battlestar RPG</h3><p class="caption">2024</p></div>
-          <div class="description"><p>I worked on a five-person team building a terminal RPG. A max heap decides who moves next, so the game can update turn order without sorting every character again.</p><p class="caption">C++ · GoogleTest · CMake</p></div>
-          <div class="links"><a class="link" href="https://github.com/aryamohammadi/Battlestar-RPG" aria-label="Battlestar RPG on GitHub">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a></div>
-        </article>
-      </section>
     </section>
 
     <section id="experience" class="split">
       <h2 class="section-title">Experience</h2>
       <div class="rows">
         <details open>
-          <summary><span><strong>IBM</strong><span class="role">Software Developer Intern</span></span><span class="date">Jun – Sep 2026</span></summary>
-          <div class="detail-copy"><p>On the watsonx Orchestrate team, I normalized search scores and rolled out vector search behind feature flags. Recall@3 rose 55%.</p><p>I automated ranking checks on 1,000+ labeled queries and wrote a Python test framework for over 80 REST endpoints.</p><p>An onboarding agent I built with IBM Granite helped cut support requests by 45%. My team also placed third out of 184 teams in IBM’s internal hackathon with a semantic cache for a coding assistant.</p></div>
+          <summary>
+            <span><strong>IBM</strong><span class="role">Software Developer Intern</span></span>
+            <span class="date">Jun – Sep 2026<span>Austin, TX</span></span>
+          </summary>
+          <div class="detail-copy">
+            <p>I improved Recall@3 by 55% in a production RAG pipeline built with Python and OpenSearch. I normalized search scores and rolled out vector search behind feature flags.</p>
+            <p>I used NDCG@10 and MRR to catch ranking regressions in CI across 1,000+ labeled queries. I also built a reusable pytest framework with shared fixtures and parameterized tests for 80+ watsonx Orchestrate REST endpoints.</p>
+            <p>I built an onboarding agent with Python, the watsonx Orchestrate ADK and IBM Granite. It helped new hires find setup instructions in internal docs. Support requests fell 45% after the Orchestrate team adopted it.</p>
+            <p>My team placed third out of 184 teams at IBM’s internal hackathon. Our semantic cache for an AI coding assistant used FastAPI and MCP, achieved a 40% hit rate and reduced response latency by 37%.</p>
+          </div>
+        </details>
+        <details open>
+          <summary>
+            <span><strong>Arya Electric LLC</strong><span class="role">Software Engineer &amp; Co-Founder</span></span>
+            <span class="date">Jun 2025 – Present<span>Irvine, CA</span></span>
+          </summary>
+          <div class="detail-copy">
+            <p>I built our project gallery and quote request system with Next.js, TypeScript, PostgreSQL and Twilio. We get new requests by text and email. The site helped us book $30K+ in jobs and increased inbound leads by 25%.</p>
+            <p>I used Claude Haiku to extract scope, budget and timing from customer messages, then validated the results with Zod. That cut intake time by 40%.</p>
+            <p>I built a Next.js and Firebase admin dashboard with authentication, image compression and automatic photo management. We cut publishing time by 80% and can update the gallery without redeploying the site.</p>
+            <div class="links">
+              <a class="link" href="https://aryaelectric.com/" aria-label="Arya Electric live site">Live site <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+              <a class="link" href="https://github.com/aryamohammadi/AryaElectricProject-Demo">Technical write-up <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M2 14 14 2M2 2h12v12" stroke="currentColor" stroke-width="1.9"/></svg></a>
+            </div>
+          </div>
         </details>
         <details>
-          <summary><span><strong>Arya Electric</strong><span class="role">Software Engineer &amp; Co-Founder</span></span><span class="date">Jun 2025 – Present</span></summary>
-          <div class="detail-copy"><p>The site brought in 25% more inbound leads and over $30,000 in booked jobs. I built a quote intake tool that extracts job details from customer messages, cutting processing time by 40%.</p><p>I also built the dashboard we use to publish project photos. It cut publishing time by 80% and let us update the gallery without redeploying the site.</p></div>
-        </details>
-        <details>
-          <summary><span><strong>UC Riverside</strong><span class="role">Computer Science &amp; Mathematics Tutor</span></span><span class="date">Sep 2024 – Jun 2025</span></summary>
-          <div class="detail-copy"><p>I spent over 600 hours tutoring 400+ students in algorithms, data structures and C++ programming. I wrote more than 50 practice problems that three other tutors adopted.</p></div>
+          <summary>
+            <span><strong>UC Riverside</strong><span class="role">Computer Science and Mathematics Tutor</span></span>
+            <span class="date">Sep 2024 – Jun 2025<span>Riverside, CA</span></span>
+          </summary>
+          <div class="detail-copy">
+            <p>I tutored 400+ students in C++ data structures and algorithms, covering memory management, recursion and complexity in individual and group sessions. The Academic Resource Center named me Tutor of the Year.</p>
+            <p>I wrote timed practice exams and used the results to target gaps in each student’s understanding. Average assessment scores rose by about 20%.</p>
+          </div>
         </details>
       </div>
     </section>
@@ -138,12 +168,9 @@
       <h2 class="section-title">About me</h2>
       <div>
         <div class="bio">
-          <img src="images/arya-illustration.webp" alt="An illustration of Arya in a beanie and headphones" width="1024" height="1024" loading="lazy">
-          <div>
-            <p>I’m finishing my B.S. in Mathematics and Computer Science at UC San Diego, with graduation expected in June 2027.</p>
-            <p>I’ve worked on search at IBM, co-founded Arya Electric and Brickt, and taught C++ and algorithms as a tutor at UC Riverside.</p>
-            <p>Off the clock, I play guitar.</p>
-          </div>
+          <p>I’m finishing my B.S. in Mathematics and Computer Science at UC San Diego, with graduation expected in June 2027.</p>
+          <p>I’ve worked on search at IBM, co-founded Arya Electric and Brickt, and taught C++ and algorithms as a tutor at UC Riverside.</p>
+          <p>Off the clock, I play guitar.</p>
         </div>
         <div class="guitar" id="gwrap" hidden>
           <div class="instrument">
@@ -158,13 +185,22 @@
             </div>
           </div>
         </div>
+        <details id="education">
+          <summary><strong>Education</strong></summary>
+          <dl>
+            <dt>University</dt><dd>University of California, San Diego</dd>
+            <dt>Degree</dt><dd>B.S. Mathematics &amp; Computer Science · Expected June 2027</dd>
+            <dt>GPA</dt><dd>3.7/4</dd>
+            <dt>Coursework</dt><dd>Data Structures, Design &amp; Analysis of Algorithms, Software Engineering, Systems Programming, Artificial Intelligence, Unsupervised Learning and Theory of Computability</dd>
+          </dl>
+        </details>
         <details id="skills">
           <summary><strong>Tools &amp; skills</strong></summary>
-          <dl><dt>Languages</dt><dd>Python, C++, C, Rust, Java, JavaScript, TypeScript, SQL, HTML and CSS</dd>
-            <dt>Frameworks</dt><dd>Next.js, React, Node.js, Express, FastAPI, Tailwind CSS and Leaflet</dd>
-            <dt>Data and tools</dt><dd>PostgreSQL, SQLite, MongoDB, OpenSearch, Firebase, Twilio, Docker, Vercel, Linux, Git, CMake, gdb and Valgrind</dd>
-            <dt>Testing</dt><dd>pytest, Jest, Supertest, GoogleTest, CI/CD and end-to-end tests</dd>
-            <dt>Systems</dt><dd>REST APIs, authentication, hybrid retrieval, retrieval-augmented generation and Model Context Protocol</dd></dl>
+          <dl>
+            <dt>Languages</dt><dd>Python, C++, C, Rust, JavaScript, TypeScript, SQL and Java</dd>
+            <dt>Frameworks &amp; tools</dt><dd>React, Next.js, Node.js, Express, FastAPI, OpenSearch, MongoDB, Docker, Git, Linux, Jest and GoogleTest</dd>
+            <dt>Concepts</dt><dd>REST APIs, CI/CD, unit and E2E testing, authentication, retrieval-augmented generation (RAG), hybrid retrieval and Model Context Protocol (MCP)</dd>
+          </dl>
         </details>
       </div>
     </section>
